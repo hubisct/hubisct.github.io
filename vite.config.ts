@@ -22,9 +22,11 @@ export default defineConfig({
     tailwindcss(),
   ],
 
-  server: {
-    allowedHosts: ['vitrine.brizzigui.com'],
-  },
+  base : '/',
+
+  // server: {
+  //   allowedHosts: ['vitrine.brizzigui.com'],
+  // },
 
   resolve: {
     alias: {
